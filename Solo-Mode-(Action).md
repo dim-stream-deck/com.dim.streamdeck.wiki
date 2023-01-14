@@ -11,7 +11,7 @@ This way the matchmaking will not *find* anyone and will start the activity some
 
 ## Activities
 - ✅ Strikes
-- ✅ Nightfall
+- ✅ Nightfalls
 - ✅ World Exploration
 - ✅ Any seasonal activity
 
