@@ -32,8 +32,18 @@ netsh advfirewall firewall add rule name=stream-deck-destiny-solo dir=OUT action
 netsh advfirewall firewall delete rule name=stream-deck-destiny-solo
 ```
 
-# Destiny Solo Enabler (`service`)
+# Windows Service
 To speed up the operation of toggling the `solo-mode` status the above commands are managed by a] Windows service that is invoked by the Stream Deck plugin.
 
-![image](https://user-images.githubusercontent.com/6225939/212492006-f860cf66-df93-4da3-9f82-c19f37b7759f.png)
+![image](https://user-images.githubusercontent.com/6225939/212495805-30b72a42-b21b-4435-9715-10d819259f02.png)
+
+You can manage the service installation from Windows Services or directly from the action settings
+
+| ![image](https://user-images.githubusercontent.com/6225939/212495875-48bb5876-b540-4cd8-bf68-bd9dcb813119.png)  	|  ![image](https://user-images.githubusercontent.com/6225939/212495883-4cb13e0e-5e09-4a40-8077-9947712a99f8.png) 	|
+|---	|---	|
+
+
+
+
+
 
