@@ -18,7 +18,7 @@ This way the matchmaking will not *find* anyone and will start the activity some
 ⚠️ This **not work** for activities where matchmaking is **required** like Crucible or Gambit. ⚠️
 
 
-## enable commands
+## Enable commands
 > These commands below should be executed as administrator.
 ```cmd
 netsh advfirewall firewall add rule name=stream-deck-destiny-solo dir=IN action=block protocol=TCP remoteport=27000-27200,3097
@@ -27,7 +27,7 @@ netsh advfirewall firewall add rule name=stream-deck-destiny-solo dir=IN action=
 netsh advfirewall firewall add rule name=stream-deck-destiny-solo dir=OUT action=block protocol=UDP remoteport=27000-27200,3097
 ```
 
-## disable commands
+## Disable commands
 ```cmd
 netsh advfirewall firewall delete rule name=stream-deck-destiny-solo
 ```
