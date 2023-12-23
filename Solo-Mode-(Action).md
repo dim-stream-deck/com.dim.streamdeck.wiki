@@ -39,7 +39,7 @@ To speed up the operation of toggling the `block` the above commands are managed
 
 You can manage the service installation from Windows Services or directly from the action settings
 
-| ![image](https://user-images.githubusercontent.com/6225939/212495875-48bb5876-b540-4cd8-bf68-bd9dcb813119.png)  |  ![image](https://user-images.githubusercontent.com/6225939/212495883-4cb13e0e-5e09-4a40-8077-9947712a99f8.png) |
+| ![image](https://github.com/dim-stream-deck/com.dim.streamdeck/assets/6225939/af570beb-2753-4fbd-ad26-bf9b78faa126) | ![image](https://github.com/dim-stream-deck/com.dim.streamdeck/assets/6225939/8e765aa0-935e-4f6a-84bd-401334745892) |
 |---|---|
 
 
