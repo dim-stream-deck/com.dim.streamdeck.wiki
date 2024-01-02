@@ -1,6 +1,7 @@
 This page show how it works the `solo mode` used in this plugin.
 
-- code available at `/solo-mode/`
+# Source Code
+The 3 executables are built from a rust code  (available at [`/solo-mode/`](https://github.com/dim-stream-deck/com.dim.streamdeck/tree/main/solo-mode)). There is a service, an installer and uninstaller.
 
 # How it works
 Some **Windows Firewall** rules are added to prevent _p2p_ connections and block matchmaking.
