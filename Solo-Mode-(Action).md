@@ -1,6 +1,6 @@
 This page show how it works the `solo mode` used in this plugin.
 
-- code available at `/solo-mode-service/`
+- code available at `/solo-mode/`
 
 # How it works
 Some **Windows Firewall** rules are added to prevent _p2p_ connections and block matchmaking.
