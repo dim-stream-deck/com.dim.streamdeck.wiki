@@ -4,4 +4,4 @@
 
 ## Loadout
 
-> coming soon
+![loadout-picker](https://github.com/dim-stream-deck/com.dim.streamdeck/assets/6225939/9aaf4336-f3c0-425a-80bc-f4592d1fc0c0)
