@@ -1,0 +1,2 @@
+> [!WARNING]
+> If you have installed the [solo mode service](https://github.com/dim-stream-deck/com.dim.streamdeck/wiki/Solo-Mode-(Action)), remember to **remove the service** before **uninstall** the plugin otherwise all the plugin files will be removed except the `sd-solo-mode.exe` that is locked from Windows since **running**.
