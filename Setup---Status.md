@@ -1,13 +1,13 @@
 ## Plugin / DIM Connection
 
-### 🟢 Green Status
+### 🟢 Ok Status
 - DIM / Stream Deck plugin compatible
 - DIM authentication configured
 
 ![image](https://github.com/dim-stream-deck/com.dim.streamdeck/assets/6225939/944e9b0b-0bc6-4f51-aa55-3583d0c04689)
 
 
-### 🔴 Red Status
+### 🔴 Error Status
 
 DIM / Stream Deck plugin incompatible
 
